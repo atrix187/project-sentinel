@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel UI</title>
+    <style>
+        :root {
+            --bg-color: #0f1115;
+            --panel-bg: #16191f;
+            --text: #e2e8f0;
+            --text-muted: #64748b;
+            --accent: #38bdf8;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --success: #10b981;
+            --border: #1e293b;
+        }
+        body {
+            margin: 0;
+            padding: 20px;
+            background: var(--bg-color);
+            color: var(--text);
+            font-family: 'Inter', -apple-system, sans-serif;
+        }
+        h1, h2, h3 { font-weight: 500; margin-top: 0; }
+        .grid { display: grid; grid-template-columns: 250px 1fr; gap: 20px; height: calc(100vh - 40px); }
+        .nav { background: var(--panel-bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px; }
+        .nav-item { padding: 10px 15px; margin-bottom: 8px; cursor: pointer; border-radius: 6px; color: var(--text-muted); transition: 0.2s; }
+        .nav-item:hover { background: var(--border); color: var(--text); }
+        .nav-item.active { background: #1e293b; color: var(--accent); font-weight: 500; border-left: 3px solid var(--accent); }
+        
+        .panel { background: var(--panel-bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px; overflow-y: auto; }
+        
+        /* Table Styles */
+        table { width: 100%; border-collapse: collapse; font-family: 'JetBrains Mono', monospace; font-size: 0.9em; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--border); }
+        th { color: var(--text-muted); font-family: 'Inter', sans-serif; font-weight: 500; position: sticky; top: 0; background: var(--panel-bg); }
+        
+        .badge { padding: 4px 8px; border-radius: 4px; font-size: 0.8em; font-weight: 600; }
+        .badge.info { background: #1e293b; color: #94a3b8; }
+        .badge.high { background: rgba(239, 68, 68, 0.1); color: var(--danger); }
+        
+        .stat-card { background: var(--bg-color); border: 1px solid var(--border); padding: 20px; border-radius: 8px; margin-bottom: 15px; }
+        .stat-val { font-size: 2em; font-weight: 300; font-family: 'JetBrains Mono', monospace; margin-top: 10px; }
+        
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="nav">
+            <h2 style="color: var(--text); font-family: 'JetBrains Mono', monospace;">> Sentinel</h2>
+            <div class="nav-item active" onclick="switchTab('feed', this)">Live Feed</div>
+            <div class="nav-item" onclick="switchTab('stats', this)">Stats</div>
+            <div class="nav-item" onclick="switchTab('alerts', this)">Alerts</div>
+            <div class="nav-item" onclick="switchTab('baseline', this)">Baseline</div>
+        </div>
+        
+        <div class="panel" id="tab-feed">
+            <h3>Live Event Stream</h3>
+            <table id="feed-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Collector</th>
+                        <th>Event</th>
+                        <th>Severity</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        
+        <div class="panel hidden" id="tab-stats">
+            <h3>System Statistics</h3>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="stat-card">
+                    <div style="color: var(--text-muted);">Processes (Known)</div>
+                    <div class="stat-val" id="stat-proc-known">0</div>
+                    <div style="color: var(--success); font-size: 0.9em; margin-top: 5px;">+<span id="stat-proc-new">0</span> in 24h</div>
+                </div>
+                <div class="stat-card">
+                    <div style="color: var(--text-muted);">Network IPs (Known)</div>
+                    <div class="stat-val" id="stat-net-known">0</div>
+                    <div style="color: var(--warning); font-size: 0.9em; margin-top: 5px;">+<span id="stat-net-new">0</span> in 24h</div>
+                </div>
+                <div class="stat-card">
+                    <div style="color: var(--text-muted);">Average Typing Speed</div>
+                    <div class="stat-val"><span id="stat-wpm">0</span> WPM</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="panel hidden" id="tab-alerts">
+            <h3>Alert Log</h3>
+            <table id="alerts-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Score</th>
+                        <th>Event</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        
+        <div class="panel hidden" id="tab-baseline">
+            <h3>ML Baseline Progress</h3>
+            <div class="stat-card">
+                <div style="color: var(--text-muted);">Feature Snapshots Collected</div>
+                <div class="stat-val" id="stat-snapshots">0</div>
+                <div style="color: var(--accent); font-size: 0.9em; margin-top: 5px;">Need 500+ for initial training</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tabId, el) {
+            document.querySelectorAll('.panel').forEach(p => p.classList.add('hidden'));
+            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+            document.getElementById('tab-' + tabId).classList.remove('hidden');
+            el.classList.add('active');
+        }
+
+        function formatTime(unix) {
+            return new Date(unix * 1000).toLocaleTimeString();
+        }
+
+        async function fetchFeed() {
+            try {
+                const res = await fetch('/api/events');
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                const tbody = document.querySelector('#feed-table tbody');
+                tbody.innerHTML = data.map(e => `
+                    <tr>
+                        <td>${formatTime(e.timestamp)}</td>
+                        <td>${e.collector}</td>
+                        <td>${e.event_type}</td>
+                        <td><span class="badge ${e.is_flagged ? 'high' : 'info'}">${e.is_flagged ? 'FLAGGED' : 'INFO'}</span></td>
+                    </tr>
+                `).join('');
+            } catch (err) {
+                console.error('Feed fetch error:', err);
+            }
+        }
+
+        async function fetchStats() {
+            try {
+                const res = await fetch('/api/stats');
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                document.getElementById('stat-proc-known').innerText = data.processes.total_known;
+                document.getElementById('stat-proc-new').innerText = data.processes.new_24h;
+                document.getElementById('stat-net-known').innerText = data.network.total_ips;
+                document.getElementById('stat-net-new').innerText = data.network.new_24h;
+                document.getElementById('stat-wpm').innerText = data.input.avg_wpm;
+            } catch (err) {
+                console.error('Stats fetch error:', err);
+            }
+        }
+
+        async function fetchAlerts() {
+            try {
+                const res = await fetch('/api/alerts');
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                const tbody = document.querySelector('#alerts-table tbody');
+                tbody.innerHTML = data.map(a => `
+                    <tr>
+                        <td>${formatTime(a.timestamp)}</td>
+                        <td><span class="badge high">${parseFloat(a.anomaly_score).toFixed(2)}</span></td>
+                        <td>${a.event_type}</td>
+                        <td>${a.description}</td>
+                    </tr>
+                `).join('');
+            } catch (err) {
+                console.error('Alerts fetch error:', err);
+            }
+        }
+
+        async function fetchBaseline() {
+            try {
+                const res = await fetch('/api/baseline');
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                document.getElementById('stat-snapshots').innerText = data.snapshots;
+            } catch (err) {
+                console.error('Baseline fetch error:', err);
+            }
+        }
+
+        function updateAll() {
+            fetchFeed();
+            fetchStats();
+            fetchAlerts();
+            fetchBaseline();
+        }
+
+        setInterval(updateAll, 2000);
+        updateAll();
+    </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+﻿# Ignore SQLite databases and temporary files
+*.db
+*.db-shm
+*.db-wal
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore OS clutter
+.DS_Store
+Thumbs.db

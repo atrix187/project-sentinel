@@ -1,0 +1,35 @@
+[agent]
+username = ""                    # auto-detected if empty
+data_dir = "./data"
+log_level = "INFO"               # DEBUG | INFO | WARNING
+
+[collectors]
+process_poll_interval = 5        # seconds
+network_poll_interval = 10       # seconds
+event_log_poll_interval = 15     # seconds
+input_flush_interval = 300       # seconds (5 minutes)
+
+watch_path = ""                  # auto = user home dir
+file_ignore_patterns = [
+    "*.tmp",
+    "*.log",
+    "*AppData\\Local\\Temp*",
+    "*sentinel.db*"
+]
+
+[detection]
+enabled = false                  # Phase 1: false. Phase 2: true
+model_path = "./data/model.pkl"
+anomaly_threshold = 0.75         # alert threshold
+auto_kill_threshold = 0.95       # auto process termination threshold
+auto_kill_enabled = false        # safety: off by default
+
+[dashboard]
+enabled = true
+host = "127.0.0.1"
+port = 5000
+
+[ml]
+implementation = "stub"          # "stub" for Phase 1, "isolation_forest" etc for Phase 2
+retrain_interval_hours = 24
+min_training_samples = 500

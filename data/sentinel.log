@@ -1,0 +1,488 @@
+2026-06-09 03:38:19,503 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 03:38:19,542 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 03:38:21,579 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 03:38:21,579 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 03:38:21,599 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 03:38:21,599 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 03:38:59,755 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 03:38:59,759 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 03:39:02,402 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 03:39:02,402 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 03:39:02,426 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 03:39:02,426 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 03:39:02,537 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\.venv\Lib\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\.venv\Lib\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\.venv\Lib\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\.venv\Lib\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 03:39:08,235 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:08] "GET / HTTP/1.1" 200 -
+2026-06-09 03:39:08,525 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-09 03:39:08,585 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:08] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:08,605 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:08] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:08,606 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:08] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:08,606 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:08] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:10,302 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:10] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:10,302 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:10] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:10,303 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:10] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:10,304 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:10] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:12,303 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:12] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:12,303 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:12] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:12,304 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:12] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:12,305 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:12] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:14,774 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:14] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:14,877 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:14] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:14,877 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:14] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:14,970 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:14] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:16,298 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:16] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:16,299 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:16] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:16,299 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:16] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:16,300 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:16] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:18,301 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:18] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:18,302 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:18] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:18,303 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:18] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:18,303 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:18] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:20,535 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:20] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:20,656 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:20] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:20,705 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:20] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:20,891 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:20] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:22,296 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:22] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:22,296 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:22] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:22,297 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:22] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:22,297 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:22] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:24,298 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:24] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:24,299 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:24] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:24,299 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:24] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:24,300 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:24] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:26,439 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:26] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:26,506 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:26] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:26,539 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:26] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:27,018 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:27] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:28,307 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:28] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:28,307 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:28] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:28,308 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:28] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:28,311 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:28] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:30,297 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:30] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:30,297 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:30] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:30,298 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:30] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:30,299 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:30] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:32,645 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:32] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:32,861 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:32] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:33,018 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:33] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:33,490 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:33] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:35,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:35] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:35,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:35] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:35,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:35] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:35,097 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:35] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:37,088 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:37] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:37,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:37] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:37,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:37] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:37,090 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:37] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:39,691 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:39] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:39,804 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:39] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:39,915 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:39] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:39,930 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:39] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:41,084 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:41] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:41,085 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:41] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:41,086 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:41] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:41,086 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:41] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:43,088 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:43] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:43,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:43] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:43,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:43] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:43,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:43] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:45,507 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:45] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:45,508 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:45] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:45,628 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:45] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:45,770 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:45] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:47,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:47] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:47,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:47] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:47,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:47] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:47,097 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:47] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:49,088 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:49] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:49,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:49] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:49,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:49] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:49,090 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:49] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:51,305 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:51] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:51,351 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:51] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:51,364 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:51] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:51,677 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:51] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:53,090 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:53] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:53,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:53] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:53,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:53] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:53,101 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:53] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:54,297 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:54] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:54,298 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:54] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:54,299 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:54] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:54,314 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:54] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:55,483 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:55] "GET / HTTP/1.1" 200 -
+2026-06-09 03:39:55,500 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:55] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:55,501 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:55] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:55,502 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:55] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:55,502 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:55] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:58,011 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:58] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:39:58,121 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:58] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:58,182 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:58] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:58,198 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:58] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:59,508 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:59] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:39:59,509 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:59] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:39:59,510 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:59] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:39:59,510 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:39:59] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:40:01,498 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:01] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:40:01,498 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:01] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:40:01,500 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:01] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:40:01,500 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:01] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:40:03,848 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:03] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 03:40:03,994 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:03] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 03:40:03,994 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:03] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 03:40:04,254 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 03:40:04] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 03:40:09,470 - __main__ - INFO - Shutdown signal received...
+2026-06-09 03:40:13,640 - __main__ - INFO - Sentinel shutdown cleanly.
+2026-06-09 14:01:30,500 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 14:01:30,518 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 19:02:04,914 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:02:04,934 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:02:04,935 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 19:02:07,453 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:02:07,453 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:02:07,481 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:02:07,481 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:02:23,571 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 19:02:46,580 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:02:46,591 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:02:46,592 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 19:02:48,418 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:02:48,418 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:02:48,440 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:02:48,440 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:02:49,313 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 19:03:05,135 - __main__ - INFO - Completed 30-day rolling DB cleanup.
+2026-06-09 19:03:46,758 - __main__ - INFO - Completed 30-day rolling DB cleanup.
+2026-06-09 19:04:20,000 - __main__ - INFO - Shutdown signal received...
+2026-06-09 19:04:26,015 - __main__ - INFO - Sentinel shutdown cleanly.
+2026-06-09 19:04:42,978 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:04:42,987 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:04:42,989 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 19:04:43,029 - agent.collectors.event_log - ERROR - Failed initial event log read: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:04:43,121 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:04:44,827 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:04:44,827 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:04:44,839 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:04:44,840 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:04:45,549 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 19:04:56,866 - __main__ - INFO - Shutdown signal received...
+2026-06-09 19:05:02,910 - __main__ - INFO - Sentinel shutdown cleanly.
+2026-06-09 19:11:41,459 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:11:41,465 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:11:41,466 - agent.collectors.file_monitor - ERROR - File monitor failed: 'handle' must be a _ThreadHandle
+2026-06-09 19:11:41,475 - agent.collectors.event_log - ERROR - Failed initial event log read: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:11:41,483 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:11:43,375 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:11:43,375 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:11:43,382 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:11:43,383 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:11:52,986 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 19:11:56,535 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:12:11,576 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:12:26,597 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:12:41,603 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:12:41,714 - __main__ - INFO - Completed 30-day rolling DB cleanup.
+2026-06-09 19:12:56,609 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:13:11,615 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:13:26,642 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:13:41,609 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:13:41,618 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:13:41,620 - agent.collectors.file_monitor - INFO - File monitor started on C:\Users\Atrix
+2026-06-09 19:13:41,629 - agent.collectors.event_log - WARNING - Security event log monitoring disabled (often requires Admin privileges): (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:13:41,662 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:13:43,756 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:13:43,756 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:13:43,770 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:13:43,770 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:13:56,665 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:14:11,667 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:14:26,673 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:14:41,676 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:14:41,811 - __main__ - INFO - Completed 30-day rolling DB cleanup.
+2026-06-09 19:14:56,679 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:15:11,684 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:15:26,687 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:15:41,690 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:15:56,695 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:16:11,698 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:16:26,745 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:16:41,766 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:16:56,784 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:17:11,802 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:17:26,808 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:17:41,811 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:17:56,814 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:18:11,819 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:18:26,822 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:18:41,850 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:18:44,996 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 19:18:56,887 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:19:11,889 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:19:26,893 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:19:41,899 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:19:56,901 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:20:11,904 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:20:26,944 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:20:41,994 - agent.collectors.event_log - ERROR - Event log monitor error: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2026-06-09 19:29:35,456 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:29:35,472 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:29:35,474 - agent.collectors.file_monitor - INFO - File monitor started on C:\Users\Atrix
+2026-06-09 19:29:36,192 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:29:36,193 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:29:36,198 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:29:36,198 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:29:40,736 - pynput.mouse.Listener - ERROR - Unhandled exception in listener callback
+Traceback (most recent call last):
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\v1\venv\Lib\site-packages\pynput\_util\win32.py", line 386, in _handler
+    converted = self._convert(code, msg, lpdata)
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\v1\venv\Lib\site-packages\pynput\_util\win32.py", line 401, in _convert
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\v1\venv\Lib\site-packages\pynput\_util\__init__.py", line 229, in inner
+    return f(self, *args, **kwargs)
+  File "C:\Users\Atrix\.gemini\antigravity-ide\scratch\sentinel\v1\venv\Lib\site-packages\pynput\_util\win32.py", line 390, in _handler
+    self._handle(code, msg, lpdata)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+TypeError: '_thread._ThreadHandle' object is not callable
+2026-06-09 19:30:35,529 - __main__ - INFO - Completed 30-day rolling DB cleanup.
+2026-06-09 19:30:36,975 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:36] "GET / HTTP/1.1" 200 -
+2026-06-09 19:30:37,004 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:37] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:37,010 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:37] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:37,010 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:37] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:37,012 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-09 19:30:37,018 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:37] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:38,998 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:38] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:38,998 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:38] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:38,999 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:38] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:39,003 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:39] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:40,998 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:40] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:40,998 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:40] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:40,999 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:40] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:41,003 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:41] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:42,997 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:42] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:42,997 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:42] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:42,998 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:42] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:43,001 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:43] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:45,005 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:45] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:45,005 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:45] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:45,005 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:45] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:45,011 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:45] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:47,001 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:47] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:47,002 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:47] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:47,007 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:47] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:47,011 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:47] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:48,998 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:48] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:48,999 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:48] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:48,999 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:48] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:49,004 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:49] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:51,000 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:51] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:51,000 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:51] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:51,001 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:51] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:51,004 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:51] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:53,004 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:53] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:53,005 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:53] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:53,005 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:53] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:53,009 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:53] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:55,002 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:55] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:55,002 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:55] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:55,003 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:55] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:55,007 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:55] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:57,011 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:57] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:57,011 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:57] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:57,012 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:57] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:57,015 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:57] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:30:58,999 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:58] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:30:58,999 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:58] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:30:59,000 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:59] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:30:59,004 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:30:59] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:01,000 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:01] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:01,000 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:01] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:01,001 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:01] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:01,004 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:01] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:03,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:03] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:03,094 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:03] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:03,094 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:03] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:03,098 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:03] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:05,099 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:05] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:05,099 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:05] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:05,099 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:05] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:05,104 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:05] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:07,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:07] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:07,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:07] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:07,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:07] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:07,097 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:07] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:09,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:09] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:09,094 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:09] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:09,094 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:09] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:09,099 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:09] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:11,090 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:11] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:11,090 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:11] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:11,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:11] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:11,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:11] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:13,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:13] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:13,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:13] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:13,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:13] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:13,100 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:13] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:15,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:15] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:15,096 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:15] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:15,097 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:15] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:15,101 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:15] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:17,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:17] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:17,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:17] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:17,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:17] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:17,097 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:17] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:19,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:19] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:19,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:19] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:19,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:19] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:19,097 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:19] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:21,088 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:21] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:21,088 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:21] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:21,089 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:21] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:21,093 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:21] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:23,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:23] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:23,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:23] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:23,088 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:23] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:23,092 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:23] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:25,100 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:25] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:25,100 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:25] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:25,101 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:25] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:25,104 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:25] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:27,086 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:27] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:27,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:27] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:27,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:27] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:27,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:27] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:29,086 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:29] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:29,086 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:29] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:29,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:29] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:29,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:29] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:31,090 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:31] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:31,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:31] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:31,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:31] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:31,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:31] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:31,774 - __main__ - INFO - Shutdown signal received...
+2026-06-09 19:31:33,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:33] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:33,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:33] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:33,091 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:33] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:33,095 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:33] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:35,083 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:35] "GET /api/stats HTTP/1.1" 200 -
+2026-06-09 19:31:35,083 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:35] "GET /api/alerts HTTP/1.1" 200 -
+2026-06-09 19:31:35,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:35] "GET /api/baseline HTTP/1.1" 200 -
+2026-06-09 19:31:35,087 - werkzeug - INFO - 127.0.0.1 - - [09/Jun/2026 19:31:35] "GET /api/events HTTP/1.1" 200 -
+2026-06-09 19:31:36,551 - __main__ - INFO - Sentinel shutdown cleanly.
+2026-06-09 19:32:06,158 - __main__ - INFO - Starting Sentinel Phase 1...
+2026-06-09 19:32:06,162 - agent.ml.stub - INFO - ML model: StubDetector loaded (Phase 1 — no detection)
+2026-06-09 19:32:06,164 - agent.collectors.file_monitor - INFO - File monitor started on C:\Users\Atrix
+2026-06-09 19:32:06,373 - __main__ - INFO - Dashboard started on 127.0.0.1:5000
+2026-06-09 19:32:06,373 - __main__ - INFO - All components started. Sentinel is observing.
+2026-06-09 19:32:06,383 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-09 19:32:06,383 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-09 19:32:10,368 - __main__ - INFO - Shutdown signal received...
+2026-06-09 19:32:16,395 - __main__ - INFO - Sentinel shutdown cleanly.
