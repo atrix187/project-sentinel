@@ -57,7 +57,7 @@ def get_ml_model():
         from agent.ml.stub import StubDetector
         return StubDetector()
 
-def consumer_thread(event_queue, stop_event, ml_model):
+def consumer_thread(event_queue, stop_event):
     """
     Reads from the shared event queue, normalizes events, and writes to DB.
     """
@@ -205,7 +205,7 @@ def main():
     ml_model = get_ml_model()
     
     # Start Consumer
-    c_thread = threading.Thread(target=consumer_thread, args=(event_queue, stop_event, ml_model), daemon=True)
+    c_thread = threading.Thread(target=consumer_thread, args=(event_queue, stop_event), daemon=True)
     c_thread.start()
     
     # Start Feature Engineer

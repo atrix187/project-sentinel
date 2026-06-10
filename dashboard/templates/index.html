@@ -118,6 +118,12 @@
     </div>
 
     <script>
+        function esc(val) {
+            const d = document.createElement('div');
+            d.textContent = val == null ? '' : String(val);
+            return d.innerHTML;
+        }
+
         function switchTab(tabId, el) {
             document.querySelectorAll('.panel').forEach(p => p.classList.add('hidden'));
             document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
@@ -139,8 +145,8 @@
                 tbody.innerHTML = data.map(e => `
                     <tr>
                         <td>${formatTime(e.timestamp)}</td>
-                        <td>${e.collector}</td>
-                        <td>${e.event_type}</td>
+                        <td>${esc(e.collector)}</td>
+                        <td>${esc(e.event_type)}</td>
                         <td><span class="badge ${e.is_flagged ? 'high' : 'info'}">${e.is_flagged ? 'FLAGGED' : 'INFO'}</span></td>
                     </tr>
                 `).join('');
@@ -176,8 +182,8 @@
                     <tr>
                         <td>${formatTime(a.timestamp)}</td>
                         <td><span class="badge high">${parseFloat(a.anomaly_score).toFixed(2)}</span></td>
-                        <td>${a.event_type}</td>
-                        <td>${a.description}</td>
+                        <td>${esc(a.event_type)}</td>
+                        <td>${esc(a.description)}</td>
                     </tr>
                 `).join('');
             } catch (err) {

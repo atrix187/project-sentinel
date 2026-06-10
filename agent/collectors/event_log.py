@@ -33,10 +33,9 @@ def read_log(log_type, last_record, event_queue, push_events=True):
         if total == 0:
             return last_record
 
-        events_read = 0
         now = int(time.time())
         newest_record = last_record
-        
+
         events = 1
         while events:
             events = win32evtlog.ReadEventLog(hand, flags, 0)
@@ -45,19 +44,19 @@ def read_log(log_type, last_record, event_queue, push_events=True):
                     if last_record and event.RecordNumber <= last_record:
                         # Reached previously processed events
                         return newest_record
-                        
+
                     if event.RecordNumber > newest_record:
                         newest_record = event.RecordNumber
-                        
+
                     event_id = event.EventID & 0xFFFF
-                    
+
                     if event_id in TARGET_EVENTS:
                         is_flagged = 0
                         if event_id == 7045: # new service
                             is_flagged = 1
                         elif event_id == 4625: # failed logon
                             is_flagged = 1
-                            
+
                         evt_data = {
                             "timestamp": int(event.TimeGenerated.timestamp()),
                             "event_id": event_id,
@@ -66,13 +65,13 @@ def read_log(log_type, last_record, event_queue, push_events=True):
                             "description": str(event.StringInserts),
                             "raw_data": "" # XML is hard via simple win32evtlog, skipping for Phase 1
                         }
-                        
+
                         if push_events:
                             event_queue.put({
                                 "type": "win_event",
                                 "data": evt_data
                             })
-                            
+
                             if is_flagged:
                                 event_queue.put({
                                     "type": "master_event",
@@ -84,8 +83,6 @@ def read_log(log_type, last_record, event_queue, push_events=True):
                                         "is_flagged": 1
                                     }
                                 })
-                                
-            events_read += len(events)
             
     except Exception as e:
         logger.error(f"Event Log Read Error ({log_type}): {e}")

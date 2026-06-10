@@ -9,11 +9,12 @@ from agent.config import get_collectors_config
 logger = logging.getLogger(__name__)
 
 class SentinelFileHandler(FileSystemEventHandler):
-    def __init__(self, event_queue, ignore_patterns):
+    def __init__(self, event_queue, ignore_patterns, ransomware_threshold):
         self.event_queue = event_queue
         self.ignore_patterns = ignore_patterns
+        self.ransomware_threshold = ransomware_threshold
         self.recent_writes = []
-        
+
     def _is_ignored(self, path):
         path_str = str(path).lower()
         if "sentinel.db" in path_str:
@@ -29,7 +30,7 @@ class SentinelFileHandler(FileSystemEventHandler):
         self.recent_writes = [w for w in self.recent_writes if now - w['time'] <= 30]
         # Count writes in same dir
         count = sum(1 for w in self.recent_writes if w['dir'] == path_dir)
-        return count > 50
+        return count > self.ransomware_threshold
         
     def process_event(self, event_type, path, src_path=None):
         if self._is_ignored(path):
@@ -98,10 +99,11 @@ def run_file_monitor(event_queue, stop_event):
     watch_path = config.get("watch_path")
     if not watch_path:
         watch_path = os.path.expanduser("~")
-        
+
     ignore_patterns = config.get("file_ignore_patterns", [])
-    
-    event_handler = SentinelFileHandler(event_queue, ignore_patterns)
+    ransomware_threshold = config.get("ransomware_write_threshold", 200)
+
+    event_handler = SentinelFileHandler(event_queue, ignore_patterns, ransomware_threshold)
     observer = Observer()
     observer.schedule(event_handler, watch_path, recursive=True)
     

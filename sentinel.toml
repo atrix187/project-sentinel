@@ -8,6 +8,7 @@ process_poll_interval = 5        # seconds
 network_poll_interval = 10       # seconds
 event_log_poll_interval = 15     # seconds
 input_flush_interval = 300       # seconds (5 minutes)
+ransomware_write_threshold = 200 # file writes in same dir within 30s to flag as ransomware
 
 watch_path = ""                  # auto = user home dir
 file_ignore_patterns = [

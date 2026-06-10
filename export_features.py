@@ -1,11 +1,11 @@
 import sqlite3
 import csv
 import json
-import os
 from pathlib import Path
 
-DB_PATH = Path("data/sentinel.db")
-OUT_PATH = Path("data/feature_export.csv")
+_BASE_DIR = Path(__file__).parent.resolve()
+DB_PATH = _BASE_DIR / "data" / "sentinel.db"
+OUT_PATH = _BASE_DIR / "data" / "feature_export.csv"
 
 def export_features():
     if not DB_PATH.exists():

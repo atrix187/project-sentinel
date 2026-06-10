@@ -9,6 +9,8 @@ logger = logging.getLogger(__name__)
 
 def is_local_ip(ip):
     """Check if an IP is a local/private address."""
+    if ip in ("0.0.0.0", "::", "::1"):
+        return True
     if ip.startswith("127.") or ip.startswith("192.168.") or ip.startswith("10."):
         return True
     # 172.16.0.0/12 range
@@ -19,8 +21,8 @@ def is_local_ip(ip):
                 return True
         except (IndexError, ValueError):
             pass
-    # Link-local and IPv6 local addresses
-    if ip.startswith("169.254.") or ip in ("::1",) or ip.startswith("fe80:") or ip.startswith("fc00:") or ip.startswith("fd00:"):
+    # Link-local and ULA IPv6
+    if ip.startswith("169.254.") or ip.startswith("fe80:") or ip.startswith("fc") or ip.startswith("fd"):
         return True
     return False
 

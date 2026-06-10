@@ -1,10 +1,8 @@
 import json
 import time
-import os
 import psutil
-from pathlib import Path
 from agent.pipeline.db import get_connection
-from agent.config import get_agent_config
+from agent.config import get_data_dir
 
 import logging
 logger = logging.getLogger(__name__)
@@ -14,8 +12,7 @@ def trigger_forensic_dump():
     Captures a snapshot of the current system state.
     """
     now = int(time.time())
-    data_dir = Path(get_agent_config().get("data_dir", "./data"))
-    forensics_dir = data_dir / "forensics"
+    forensics_dir = get_data_dir() / "forensics"
     forensics_dir.mkdir(parents=True, exist_ok=True)
     
     out_file = forensics_dir / f"alert_{now}.json"

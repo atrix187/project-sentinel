@@ -110,7 +110,6 @@ def compute_features(window_seconds=60):
                 INSERT INTO feature_snapshots (timestamp, features)
                 VALUES (?, ?)
             ''', (now, json.dumps(features)))
-            conn.commit()
 
     except Exception as e:
         logger.error(f"Error computing features: {e}")
